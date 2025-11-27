@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Creature Search App</title>
+        <link rel="stylesheet" href="creature-app.css">
+    </head>
+    <body>
+        
+        <div class="creature-dex-container">
+            <div class="creature-dex-top-container">
+                <div class="lights green"></div>
+                <div class="lights yellow"></div>
+                <div class="lights red"></div>
+            </div>
+            <div class="creature-dex-left-right-container">
+                <div class="creature-dex-left-container">
+                    <div class="screen-container">
+                        <input id="search-input" placeholder="Search ID or Name" required>
+                        <div class="screen-display">
+                            <hr>
+                            <div class="creature-name-id">
+                                <p id="creature-name"></p>
+                                <p id="creature-id"></p>
+                            </div>
+                            <hr>
+                            <div class="creature-weight-height">
+                                <p id="weight"></p>
+                                <p id="height"></p>
+                            </div>
+                            <hr>
+                            <div id="types"></div>
+                            <hr>
+                            <div class="special">
+                                <p id="name"></p>
+                                <p id="description"></p>
+                            </div>
+                            <hr>
+                            <div class="stats">
+                                <p>HP: <span id="hp"></span></p>
+                                <p>Attack: <span id="attack"></span></p>
+                                <p>Defence: <span id="defense"></span></p>
+                                <p>Sp. Attack: <span id="special-attack"></span></p>
+                                <p>Sp. Defence: <span id="special-defense"></span></p>
+                                <p>Speed: <span id="speed"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="btn-container">
+                        <div class="btn-border">
+                            <button type="button" id="search-button" class="btn">Scan</button>
+                        </div>
+                        <button type="button" id="index-btn" class="index-btn">Index</button>
+                    </div>
+                </div>
+                <div class="divider">
+                    <div class="divider-top-line-1"></div>
+                    <div class="divider-top-line-2"></div>
+                    <div class="divider-bottom-line-1"></div>
+                    <div class="divider-bottom-line-2"></div>
+                </div>
+                <div class="creature-dex-right-container">
+                    <h4>Creature Index</h4>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                            </tr>
+                        </thead>
+                        <tbody id="creature-index-table"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <script src="creature-app.js"></script>
+    </body>
+</html>
